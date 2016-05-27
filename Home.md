@@ -1,0 +1,3 @@
+Welcome to the Indramayu-Kota-Wisata wiki!
+Pernahkah kalian berkunjung dan menjelajah kabupaten Indramayu? Mungkin sebagian orang mengenal Indramayu karena dilalui jalur pantai utara (Pantura) Jawa. Tak sedikit dari mereka hanya sekedar lewat, tanpa pernah menyadari berbagai potensi wisata terbaik ada di dalamnya. Untuk itu, pemerintah Kabupaten Indramayu mewacanakan “Indramayu Kota Wisata” sebagai ajang promosi potensi wisata.
+Mendukung wacana dari Pemkab Indramayu, disini saya akan menyajikan beberapa [review potensi Indramayu Kota Wisata](https://ohthatisnice.com/indramayu-kota-wisata-surga-baru-traveler/). Sehingga kalian dapat memiliki referensi baru untuk liburan yang akan datang. Jadi simak baik-baik ya!
